@@ -9,7 +9,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.manglyextension.plugins.weebcentral"
+    namespace = "com.eren76.manglyextension.plugins.weebcentral"
     compileSdk = 34
 
     compileOptions {

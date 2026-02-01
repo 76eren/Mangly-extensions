@@ -1,5 +1,5 @@
 {
-  "entryClass": "com.example.manglyextension.plugins.testsource.TestSource",
+  "entryClass": "com.eren76.manglyextension.plugins.testsource.TestSource",
   "name": "TestSource",
-  "version": "1.1"
+  "version": "1.2"
 }

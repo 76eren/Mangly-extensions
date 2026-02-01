@@ -1,9 +1,9 @@
-package com.example.manglyextension.plugins.testsource
+package com.eren76.manglyextension.plugins.testsource
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.example.manglyextension.plugins.IPreferences
-import com.example.manglyextension.plugins.PreferenceUi
+import com.eren76.manglyextension.plugins.IPreferences
+import com.eren76.manglyextension.plugins.PreferenceUi
 
 // This is a sample implementation of IPreferences.
 // The actual implementation is being handled by the main Mangly app, all this does is allow create the extension and test it using mock preferences

@@ -1,13 +1,10 @@
-package com.example.manglyextension.plugins.testsource
+package com.eren76.manglyextension.plugins.testsource
 
-import com.example.manglyextension.plugins.IPreferences
-import com.example.manglyextension.plugins.PreferenceUi
-import com.example.manglyextension.plugins.Source
+import com.eren76.manglyextension.plugins.IPreferences
+import com.eren76.manglyextension.plugins.PreferenceUi
+import com.eren76.manglyextension.plugins.Source
 
 // These can be used for things like web scraping, however this example wont use it
-import org.jsoup.Jsoup
-import org.jsoup.nodes.Document
-import org.jsoup.select.Elements
 
 
 // This is a sample implementation of a source plugin for Mangly.

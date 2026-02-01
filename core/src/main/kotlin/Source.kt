@@ -1,4 +1,4 @@
-package com.example.manglyextension.plugins
+package com.eren76.manglyextension.plugins
 
 abstract class Source(prefs: IPreferences?) {
     val preferences: IPreferences? = prefs
