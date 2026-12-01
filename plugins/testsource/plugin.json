@@ -1,6 +1,6 @@
 {
   "entryClass": "com.eren76.manglyextension.plugins.testsource.TestSource",
   "name": "TestSource",
-  "version": "1.2",
-  "targetApiVersion": 1
+  "version": "1.2.1",
+  "targetApiVersion": 2
 }

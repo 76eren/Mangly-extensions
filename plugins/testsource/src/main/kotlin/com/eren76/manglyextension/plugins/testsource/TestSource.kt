@@ -111,4 +111,35 @@ class TestSource(prefs: IPreferences?) : Source(prefs) {
         return "Test Manga"
     }
 
+    override suspend fun getFeaturedPage(): Map<String, List<FeaturedResult>> {
+        val result: Map<String, List<FeaturedResult>>
+
+        val section1Results: MutableList<FeaturedResult> = ArrayList()
+        for (i in 1..10) {
+            val title = "Featured Item $i"
+            val imageUrl = "https://img.freepik.com/free-photo/abstract-bright-green-square-pixel-tile-mosaic-wall-background-texture_1258-72164.jpg"
+            val url = "https://example.com/featured/item$i"
+            val headers = mutableListOf<Header>()
+            headers.add(Header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0"))
+            section1Results.add(FeaturedResult(title, imageUrl, url, headers))
+        }
+
+        val section2Results: MutableList<FeaturedResult> = ArrayList()
+        for (i in 11..16) {
+            val title = "Featured Item $i"
+            val imageUrl = "https://img.freepik.com/free-photo/abstract-bright-green-square-pixel-tile-mosaic-wall-background-texture_1258-72164.jpg"
+            val url = "https://example.com/featured/item$i"
+            val headers = mutableListOf<Header>()
+            headers.add(Header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0"))
+            section2Results.add(FeaturedResult(title, imageUrl, url, headers))
+        }
+
+        result = mapOf(
+            "Section 1" to section1Results,
+            "Section 2" to section2Results
+        )
+
+        return result
+    }
+
 }
